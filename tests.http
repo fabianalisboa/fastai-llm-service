@@ -1,0 +1,22 @@
+### Teste 1: Consulta de Boas Práticas Python (POST /chat)
+# Endpoint: http://127.0.0.1:8000/chat
+# Objetivo: Verificar se o serviço está respondendo corretamente com uma resposta técnica (Status 200 OK).
+
+POST http://127.0.0.1:8000/chat
+Content-Type: application/json
+
+{
+  "message": "Qual é a principal recomendação da PEP 8 para nomes de variáveis em Python?",
+  "history": []
+}
+
+### Teste 2: Consulta sobre outro tópico técnico
+# Objetivo: Verificar se a lógica de IA está funcionando para diferentes prompts.
+
+POST http://127.0.0.1:8000/chat
+Content-Type: application/json
+
+{
+  "message": "Explique a diferença entre uma lista e um set (conjunto) em Python.",
+  "history": []
+}
